@@ -28,11 +28,11 @@ the lowest Kotlin the modules support.
 
 | Module | What it checks | JSON binding |
 |---|---|---|
-| `java-cli` | The probe catalogue and the endpoint measurements | `teams4j-cards-jackson` |
+| `java-cli` | The probe catalogue and the endpoint measurements | `teams4j-cards-jackson2` |
 | `kotlin-cli` | The Kotlin DSL and `sendAwait`; the nullness contract without jspecify; no Jackson on the classpath | `teams4j-cards-kotlinx` |
 | `boot-app` | The starter's auto-configuration on Boot 3.5 and 4.1 | brought in by the starter |
 | `log-cli` | `teams4j-logback` and `teams4j-log4j2`: rendering, suppression and the dropped count | none needed |
-| `bot-cli` | `teams4j-bot` against a real bot registration: inbound verification, replies, update, delete, targeted | `teams4j-cards-jackson` |
+| `bot-cli` | `teams4j-bot` against a real bot registration: inbound verification, replies, update, delete, targeted | `teams4j-cards-jackson2` |
 
 ## Running
 
